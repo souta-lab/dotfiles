@@ -1,6 +1,6 @@
 # dotfiles
 
-SwayFX desktop dotfiles — Catppuccin Mocha theme.
+SwayFX desktop dotfiles (Catppuccin Mocha theme).
 
 ## Contents
 
@@ -34,7 +34,7 @@ cd ~/dotfiles
 
 ## Requirements
 
-- swayfx (or sway — SwayFX-only options like `corner_radius`, `blur`, `shadows`, `layer_effects` are ignored or error on vanilla sway)
+- swayfx (or sway; SwayFX-only options like `corner_radius`, `blur`, `shadows`, `layer_effects` are ignored or error on vanilla sway)
 - waybar, wofi, mako, kanshi, swaylock
 - ghostty
 - fcitx5, grim, slurp, wl-clipboard, brightnessctl
